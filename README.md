@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LemariKita — Prototipe Platform Pengelolaan & Penyaluran Pakaian Layak Pakai
 
 Prototipe web **Next.js 14** (App Router + TypeScript + Tailwind CSS) berdasarkan `PRD_LemariKita.md`, siap di-deploy ke **Vercel Gratis (Hobby Plan)** tanpa memerlukan database eksternal.
@@ -25,3 +26,6 @@ npm run dev
 2. Buka [vercel.com](https://vercel.com) → **Add New Project** → pilih repositori `LemariKita`.
 3. Biarkan pengaturan default Next.js (`npm run build`), lalu klik **Deploy**.
 4. Tidak ada Environment Variable atau database yang perlu dikonfigurasi.
+=======
+# Lemari-Kita
+>>>>>>> a84556d9db55449d481f5879fd214aee86ccf6cc
